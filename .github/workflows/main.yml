@@ -28,7 +28,7 @@ jobs:
           --workpath "installer\build"
           --specpath "installer"
           --clean
-          "src\task_dashboard.py"
+          task_dashboard.py"
 
       - name: Install Inno Setup
         run: choco install innosetup -y --no-progress
