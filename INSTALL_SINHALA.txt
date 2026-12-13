@@ -1,0 +1,57 @@
+══════════════════════════════════════════════════════════════
+  Smart Task Dashboard – ස්ථාපන මාර්ගෝපදේශය (Sinhala)
+══════════════════════════════════════════════════════════════
+
+මෙම යෙදුම Windows 7 / 8 / 10 / 11 සඳහා නිර්මාණය කර ඇත.
+
+
+▶ ක්‍රමය 1 : සරලම ක්‍රමය (Python ඇති නම්)
+────────────────────────────────────────
+1. installer ෆෝල්ඩරය විවෘත කරන්න.
+2. Install.bat මත right-click → "Run as administrator"
+3. Desktop එකේ shortcut එකක් එනු ඇත.
+4. ඒක click කර Dashboard එක විවෘත කරන්න.
+
+
+▶ ක්‍රමය 2 : .exe ගොනුවක් සාදා ගැනීම (Python නැති පරිගණකවලට)
+────────────────────────────────────────
+1. Command Prompt විවෘත කර:
+      pip install pyinstaller
+
+2. installer\Build_EXE.bat run කරන්න.
+
+3. dist\SmartTaskDashboard.exe ගොනුව ලැබේ.
+   මෙය ඕනෑම Windows පරිගණකයකට copy කර double-click කරන්න.
+
+
+▶ ක්‍රමය 3 : Professional Installer (Inno Setup)
+────────────────────────────────────────
+1. පළමුව Build_EXE.bat run කර .exe සාදන්න.
+2. Inno Setup Compiler (නොමිලේ) download කරන්න.
+3. SmartTaskDashboard.iss විවෘත කර Compile කරන්න.
+4. Setup.exe එකක් ලැබේ.
+
+
+▶ දත්ත ගබඩාව
+────────────────────────────────────────
+සියලුම කාර්ය සහ settings සුරැකෙන්නේ:
+   %APPDATA%\SmartTaskDashboard\
+
+Program Files තුළ ලියන්නේ නැති නිසා permission ගැටලු නැත.
+
+
+▶ Uninstall
+────────────────────────────────────────
+Start Menu → Smart Task Dashboard → Uninstall
+හෝ installer\Uninstall.bat run කරන්න.
+
+(දත්ත මකන්නේ නැත – අවශ්‍ය නම් අතින් මකන්න)
+
+
+▶ ගැටලු ඇත්නම්
+────────────────────────────────────────
+• Python හමු නොවේ → python.org වෙතින් download කර "Add to PATH" tick කරන්න.
+• Font නොපෙනේ → Windows එකේ "Iskoola Pota" හෝ "Nirmala UI" ඇති බව බලන්න.
+• Sound නැත → Speaker on කර ඇතිද බලන්න.
+
+══════════════════════════════════════════════════════════════
